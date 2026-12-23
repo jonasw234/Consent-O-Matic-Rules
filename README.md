@@ -19,4 +19,5 @@ Currently supported:
 - [Cookie Control](https://cookiecontrol.com/)
 - [Finsweet Cookie Consent Banner for Webflow](https://finsweet.com/components/cookie-consent)
 - [FlowConsent](https://www.flowconsent.com/)
+- [ConsentOS](https://www.consentos.dev/)
 - three generic detections, found e.g. on <https://nonfunctional.substack.com/p/passkeys-are-a-trap-do-not-use-them>, <https://report-uri.com/>, and <https://next-levels.de/>
